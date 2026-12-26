@@ -1,7 +1,6 @@
-export const PHONE = "+91 94742 32207";
-export const PHONE_HREF = "tel:+919474232207";
-export const PHONE_2 = "+91 76950 43342";
-export const PHONE_2_HREF = "tel:+917695043342";
+// MeridianGrid, until the client confirms. Client: +91 94742 32207, WhatsApp +91 76950 43342
+export const PHONE = "+91 80004 03090";
+export const PHONE_HREF = "tel:+918000403090";
 export const EMAIL = "bookandamantropico@gmail.com";
 export const EMAIL_2 = "inquiry@andamantropico.com";
 export const ADDRESS =
@@ -10,7 +9,7 @@ export const MAPS_HREF = `https://www.google.com/maps/search/?api=1&query=${enco
 export const REVIEWS_HREF = "https://www.google.com/search?q=andaman+tropico+reviews";
 
 export const whatsapp = (text: string) =>
-  `https://wa.me/917695043342?text=${encodeURIComponent(text)}`;
+  `https://wa.me/918000403090?text=${encodeURIComponent(text)}`;
 
 export const NAV = [
   ["Islands", "#islands"],

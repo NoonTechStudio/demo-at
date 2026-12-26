@@ -1,7 +1,7 @@
 import Image from "next/image";
 import {
   ACTIVITIES, ADDRESS, EMAIL, EMAIL_2, FAQS, MAPS_HREF, MONTHS, NAV, PACKAGES,
-  PHONE, PHONE_2, PHONE_2_HREF, PHONE_HREF, REVIEWS, REVIEWS_HREF, whatsapp,
+  PHONE, PHONE_HREF, REVIEWS, REVIEWS_HREF, whatsapp,
 } from "./_components/data";
 import { Enquiry } from "./_components/enquiry";
 import { Header } from "./_components/header";
@@ -26,7 +26,6 @@ const jsonLd = {
   "@type": "TravelAgency",
   name: "Andaman Tropico",
   url: "https://andamantropico.com",
-  telephone: "+919474232207",
   email: EMAIL,
   address: {
     "@type": "PostalAddress",
@@ -186,7 +185,7 @@ export default function Home() {
               <h2 className="title">Tell us about your trip</h2>
               <p className="mt-5 max-w-[42ch] text-lg">We&apos;ll reply with a plan made for you. Changing it is free.</p>
               <ul className="mt-9 space-y-5 font-semibold">
-                <li className="flex gap-4"><Icon name="phone" className="mt-1 shrink-0 text-sun" /><span><a className="hover:underline" href={PHONE_HREF}>{PHONE}</a><br /><a className="hover:underline" href={PHONE_2_HREF}>{PHONE_2}</a></span></li>
+                <li className="flex gap-4"><Icon name="phone" className="mt-1 shrink-0 text-sun" /><span><a className="hover:underline" href={PHONE_HREF}>{PHONE}</a></span></li>
                 <li className="flex gap-4"><Icon name="mail" className="mt-1 shrink-0 text-sun" /><span className="min-w-0 break-words"><a className="hover:underline" href={`mailto:${EMAIL}`}>{EMAIL}</a><br /><a className="hover:underline" href={`mailto:${EMAIL_2}`}>{EMAIL_2}</a></span></li>
                 <li className="flex gap-4"><Icon name="pin" className="mt-1 shrink-0 text-sun" /><a className="max-w-[34ch] hover:underline" href={MAPS_HREF} target="_blank" rel="noopener">{ADDRESS}</a></li>
               </ul>
